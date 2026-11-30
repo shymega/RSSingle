@@ -3,5 +3,5 @@ feedparser==6.0.14
 listparser==0.20
 lxml==6.1.3
 python-dateutil==4.0.0
-pyyaml==6.0.3
+pyyaml==6.0.4
 pyinstaller==6.22.3
